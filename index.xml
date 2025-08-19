@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Polecat was here</title>
+    <link>https://a-v-popov.github.io/</link>
+    <description>Recent content on Polecat was here</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 19 Aug 2025 14:58:27 +0200</lastBuildDate>
+    <atom:link href="https://a-v-popov.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My First Post</title>
+      <link>https://a-v-popov.github.io/posts/my-first-post/</link>
+      <pubDate>Tue, 19 Aug 2025 14:58:27 +0200</pubDate>
+      <guid>https://a-v-popov.github.io/posts/my-first-post/</guid>
+      <description>&lt;p&gt;Polecat was here as well.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
